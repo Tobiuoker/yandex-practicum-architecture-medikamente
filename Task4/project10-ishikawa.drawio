@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" version="26.0.0">
+  <diagram id="medikamente-ishikawa" name="Ishikawa">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Диаграмма Исикавы: узкие места миграции «Медикаменте»" style="text;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1F2937;" parent="1" vertex="1">
+          <mxGeometry x="40" y="30" width="1000" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tail" value="МИГРАЦИЯ" style="shape=triangle;direction=west;whiteSpace=wrap;html=1;fillColor=#64748B;strokeColor=#475569;fontColor=#FFFFFF;fontStyle=1;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="70" y="450" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="effect" value="&lt;b&gt;Снижение производительности&lt;br&gt;и доступности новой системы&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B91C1C;strokeColor=#7F1D1D;fontColor=#FFFFFF;fontSize=16;" parent="1" vertex="1">
+          <mxGeometry x="1290" y="420" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="spine" value="" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=4;strokeColor=#334155;" parent="1" source="tail" target="effect" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="j1" value="" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" parent="1" vertex="1">
+          <mxGeometry x="370" y="495" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="j2" value="" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" parent="1" vertex="1">
+          <mxGeometry x="700" y="495" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="j3" value="" style="ellipse;opacity=0;fillOpacity=0;strokeOpacity=0;" parent="1" vertex="1">
+          <mxGeometry x="1030" y="495" width="10" height="10" as="geometry" />
+        </mxCell>
+
+        <mxCell id="infra" value="&lt;b&gt;ИНФРАСТРУКТУРА&lt;/b&gt;&lt;br&gt;• один сервер, нет резерва&lt;br&gt;• мало процессора, памяти и дисковых операций&lt;br&gt;• каналы и межсетевые экраны филиалов&lt;br&gt;• не проверено хранилище копий" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontColor=#1E3A8A;align=left;verticalAlign=top;spacing=10;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="210" y="130" width="320" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="data" value="&lt;b&gt;ДАННЫЕ&lt;/b&gt;&lt;br&gt;• дубликаты и ошибки Excel&lt;br&gt;• нет единого идентификатора пациента&lt;br&gt;• большой объём сканов и неверные индексы&lt;br&gt;• конкуренция за слот врача" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;align=left;verticalAlign=top;spacing=10;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="550" y="130" width="320" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="integration" value="&lt;b&gt;ИНТЕГРАЦИИ&lt;/b&gt;&lt;br&gt;• две файловые 1С, кассы и почта&lt;br&gt;• лимиты лаборатории, платежей, уведомлений&lt;br&gt;• нет идемпотентности&lt;br&gt;• повторы и несовместимые форматы" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontColor=#78350F;align=left;verticalAlign=top;spacing=10;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="890" y="130" width="320" height="170" as="geometry" />
+        </mxCell>
+
+        <mxCell id="architecture" value="&lt;b&gt;АРХИТЕКТУРА И КОД&lt;/b&gt;&lt;br&gt;• слишком ранние микросервисы&lt;br&gt;• длинные синхронные цепочки&lt;br&gt;• единая точка IAM, политик и согласий&lt;br&gt;• удалённый ключ и аудит на каждый запрос" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;fontColor=#4C1D95;align=left;verticalAlign=top;spacing=10;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="210" y="700" width="320" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="migration" value="&lt;b&gt;ПРОЦЕСС МИГРАЦИИ&lt;/b&gt;&lt;br&gt;• переход всех участков сразу&lt;br&gt;• запись в две системы&lt;br&gt;• нет пробного перехода и сверки&lt;br&gt;• нет проверенного отката" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE7F3;strokeColor=#DB2777;fontColor=#831843;align=left;verticalAlign=top;spacing=10;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="550" y="700" width="320" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="team" value="&lt;b&gt;КОМАНДА И ЭКСПЛУАТАЦИЯ&lt;/b&gt;&lt;br&gt;• три технических специалиста&lt;br&gt;• нет владельцев и дежурства&lt;br&gt;• нет профиля нагрузки и трассировки&lt;br&gt;• пользователи не обучены" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;fontColor=#7F1D1D;align=left;verticalAlign=top;spacing=10;fontSize=13;" parent="1" vertex="1">
+          <mxGeometry x="890" y="700" width="320" height="170" as="geometry" />
+        </mxCell>
+
+        <mxCell id="b1" value="" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=3;strokeColor=#2563EB;" parent="1" source="infra" target="j1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=3;strokeColor=#16A34A;" parent="1" source="data" target="j2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=3;strokeColor=#D97706;" parent="1" source="integration" target="j3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" value="" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=3;strokeColor=#7C3AED;" parent="1" source="architecture" target="j1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b5" value="" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=3;strokeColor=#DB2777;" parent="1" source="migration" target="j2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b6" value="" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=3;strokeColor=#DC2626;" parent="1" source="team" target="j3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
